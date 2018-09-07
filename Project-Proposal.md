@@ -58,8 +58,9 @@ The application will be informed of the current location of the user by incorpor
 For Culture Fever, we will come out with engaging and interesting design of interface. All of the Norman’s three level design (Visceral emotional design, Behavioural emotional design and Reflective emotional design) must be fulfilled in order to create a positive experience to the users.
 
 ## 4.0 Plan of Work
-| Phases        | Methods to use| Plan of Week|
+| Phases        | Methods to use| Week|
 | ------------  | ------------- | -----:|
 | **Initial Requirements & Design:** Obtaining the prospective users’ ideas and Identifying their needs about the system. Doing researches on previous studies, existing systems and analyze their advantages and disadvantages. Who are our target users? What features are important to them? How to make the system or product more interactive? Identifying design tools and develop initial designs (sketches).| ‘Quick and Dirty', Interviews/surveys, Creating personas, Producing the conceptual model or mental models, Workflow, Brainstorming the design| Week 8|
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| **Prototype & Evaluation:** Creating a prototype based on conceptual model and system requirements. Designing interaction flows and user interface for the core features. Designing an evaluation protocol that includes the choice of users, the tasks for participants, the processes, etc. Doing user evaluation and recording users’ reaction & performance.| Interviews/surveys for user testing, Direct observation, Video/picture recording, Note-taking| Week 10 |
+| **Iteration & Evaluation** According to the previous user evaluation, find the problems, analysis the results. Identifying specific usability and user experience goals. Fixing the problems from last evaluation and do more use testing. Keep iterating until we get satisfied results from evaluation.| Interviews/surveys for user testing, Direct observation, Video/picture recording, Note-taking, Heuristic evaluation, Questionnaire-based evaluation|Week 11 & 12|
+| **Final prototype** Submit the final high-fidelity prototype | are neat      | Week 13|
