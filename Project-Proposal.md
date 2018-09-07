@@ -84,11 +84,30 @@ She is a second year postgraduate student in Interaction Design. During the stud
 
 ## 6.0 SCORE Analysis
 ### 6.1 Strengths
-**Team:**
+### Team:
 
 Team members have different background studies (Interaction Design and Software engineering) so the ideas and opinions may varies. So, we use these differences to maximize our potential in achieving what best for the team. All of the team members are international students and have different cultural background. Besides, our project focus on the cultural barriers where all team members can relate to. The team members are hardworking and committed towards this project with strong work ethic. 
 
-**Project:**
+### Project:
 As stated that all team members can relate well with the problem space, so it could be an advantage for us. There are some existing applications that seem similar to our project. This can allow us to observe the current offerings applications and the user reviews on the application. With the data, it may help us to build a better solution to the problem.
 
+### 6.2 Challenges
+### Team:
 
+**Communication** - The team may be having initial communication barriers as we have different native language and just happen only to get to know each other during the team forming. 
+
+**Different primary domain research** - Two of the team members are doing public transport wayfinding while the other two members are doing “language barriers” in the previous domain research. This could be a challenge for us to get along as we have different goals and interest. Resulting in extra efforts to explore a new problem space that each member are not familiar with. 
+
+**Group meeting and discussion** - All of the team members have different timetable and classes to attend and that is hard for us to set a group meeting for discussions.
+
+### Project:
+As stated that all team members can relate well with the problem space, so it could be an advantage for us. There are some existing applications that seem similar to our project. This can allow us to observe the current offerings applications and the user reviews on the application. With the data, it may help us to build a better solution to the problem.
+
+### 6.3 Options
+Having a programming and designing background of studies, with extra of UX and UI experience, we could build a great prototype with interactive and engaging design. If we go into mobile development, team members must develop skills pertaining to mobile application environment. In addition to this, users have high acceptance towards high interactivity and seamless design which we can incorporate into the project. 
+
+### 6.4 Responses
+We expect that the customers can use the application at its full potential and gain valuable experience while using the application with the animation and interactivity that are involved. We will be careful when introducing the cultures with correct information to protect the cultural sensitivity and not to offend one's culture.
+
+### 6.5 Effectiveness
+In order to deliver the project on time, we decided to follow the plan of work and try to communicate effectively. All conflicts will be solve according to the conflict agreement. To achieve the project goals, all members should focused and make use of everyone's skills to deliver the project successfully.
