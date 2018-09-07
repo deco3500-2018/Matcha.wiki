@@ -60,7 +60,24 @@ For Culture Fever, we will come out with engaging and interesting design of inte
 ## 4.0 Plan of Work
 | Phases        | Methods to use| Week|
 | ------------  | ------------- | -----:|
-| **Initial Requirements & Design:** Obtaining the prospective users’ ideas and Identifying their needs about the system. Doing researches on previous studies, existing systems and analyze their advantages and disadvantages. Who are our target users? What features are important to them? How to make the system or product more interactive? Identifying design tools and develop initial designs (sketches).| ‘Quick and Dirty', Interviews/surveys, Creating personas, Producing the conceptual model or mental models, Workflow, Brainstorming the design| Week 8|
-| **Prototype & Evaluation:** Creating a prototype based on conceptual model and system requirements. Designing interaction flows and user interface for the core features. Designing an evaluation protocol that includes the choice of users, the tasks for participants, the processes, etc. Doing user evaluation and recording users’ reaction & performance.| Interviews/surveys for user testing, Direct observation, Video/picture recording, Note-taking| Week 10 |
-| **Iteration & Evaluation:** According to the previous user evaluation, find the problems, analysis the results. Identifying specific usability and user experience goals. Fixing the problems from last evaluation and do more use testing. Keep iterating until we get satisfied results from evaluation.| Interviews/surveys for user testing, Direct observation, Video/picture recording, Note-taking, Heuristic evaluation, Questionnaire-based evaluation|Week 11 & 12|
-| **Final prototype:** Submit the final high-fidelity prototype |      | Week 13|
+| **Initial Requirements & Design:** Obtaining the prospective users’ ideas and Identifying their needs about the system. Doing researches on previous studies, existing systems and analyze their advantages and disadvantages. Who are our target users? What features are important to them? How to make the system or product more interactive? Identifying design tools and develop initial designs (sketches).| ‘Quick and Dirty', Interviews/surveys, Creating personas, Producing the conceptual model or mental models, Workflow, Brainstorming the design| 8|
+| **Prototype & Evaluation:** Creating a prototype based on conceptual model and system requirements. Designing interaction flows and user interface for the core features. Designing an evaluation protocol that includes the choice of users, the tasks for participants, the processes, etc. Doing user evaluation and recording users’ reaction & performance.| Interviews/surveys for user testing, Direct observation, Video/picture recording, Note-taking| 10 |
+| **Iteration & Evaluation:** According to the previous user evaluation, find the problems, analysis the results. Identifying specific usability and user experience goals. Fixing the problems from last evaluation and do more use testing. Keep iterating until we get satisfied results from evaluation.| Interviews/surveys for user testing, Direct observation, Video/picture recording, Note-taking, Heuristic evaluation, Questionnaire-based evaluation|11 & 12|
+| **Final prototype:** Submit the final high-fidelity prototype |      | 13|
+
+## 5.0 Team
+**Nur Aisyah – Team leader/Graphic Designer**
+
+She have been doing a lot of web development projects during her study and work with many graphic design projects as well. She have the skill sets (HTML, CSS, any front end framework, Laravel framework, MySQL, database design) to build a complete website system with beautiful interfaces. She hopes that the prototype that will be build fulfil the team's aspirations of how it is going to look.
+
+**Nur Syafiqah – Programmer**
+
+Syafiqah capable to program in Java, PHP, Visual Basic and C++. She have the abilities to design and build database management system using MySQL. Lastly, she experienced in mobile application development using Xamarin and Visual Studio.
+
+**Jiaxin Ai – UX/UI designer**
+
+Last semester, she learned HTML, CSS, Javascript, and python. She also has familiar with the design process and can use some design software such as AI, PS, XD. For this team, she hopes she can make her best effort to support the team with her knowledge of the interaction design. She will do the UI/UX design to help the team achieve their goals.
+
+**Jiawei Liu - UX/UI designer**
+
+She is a second year postgraduate student in Interaction Design. During the study of Business for her bachelor degree, she found her interests in graphic and interaction design. Based on what she learned last semester, she can use some basic HTML/CSS/JavaScript and familiar with the process of interaction design and user evaluation methods. Her goals for this course is to work in a team with collaborative manner and get to know more about human-centered interactive design processes and methods. 
