@@ -18,7 +18,7 @@ Learning different cultures can help understand people’s travel behaviour and 
 
 Some papers suggested their solutions to build bridges to connect different cultures.  In one keynote speech at Boao Forum for Asia by Chinese President Xi Jinping, he mentioned the importance of effective dialogue and inter-civilisation exchanges to help overcome conflicts and challenges in cultural differences. Assimilation can be further encourage by promoting equality and tolerance to maintain prosperous and harmony environment (Weifang, 2018). This proves the needs to inform people on the existence of different countries and cultures to narrow down the cultural barriers that exist across people from different countries, religions and traditions. (Jabbar & Mirza, 2017) discuss about the role of academic tutor as a channel to unravel the cultural branching strategies in the classroom. Their findings discuss the three main themes in depth which are “culture as a vehicle for learning”, “adjusting to culture” and “student capability and skills”. They also mentioned that the teaching practices fail to meet the needs of culturally diverse classroom preventing the ethnic minority students from achieving their full potential. Being culturally aware is becoming an important skill to have to avoid those various stereotypical notions about people from other cultures.
 
-## Design Opportunity / Concept
+## 3.0 Design Opportunity / Concept
 The design efforts that we come up with is to make the project available on a mobile application and/or a web application. The purpose of this application would be to introduce people to other people countries and cultures, the do’s and don’t, cultural comparisons, foods and fun facts of the countries. To connect people with as much information as possible towards one’s country and incorporate as many features in the application to provide insights on other cultures. We also may achieve this by crowdsourcing cultural videos of locals and visitors, thus turning culture into reality.
 
 In order to make the main function of the application work, we need to create a digital world map, which must be clickable and resizable. We will reduce the brightness of this world map when the user have not explore a particular country. The map brightness of that area will change accordingly when a user have explored the area of the map. 
@@ -31,14 +31,31 @@ The challenges of our project is the efforts to collect world’s culture inform
 
 We expect users to explore the culture of each region of the world from our application. Users can unlock maps to record the cultures they have explored, enhance their emphasis on cultural protection, and appreciate the beautiful cultural heritage of each country. At the same time, realize the importance of protecting and knowing one’s culture.
 
-**Platform ideas**
-
+### 3.1 Platform ideas
 For the time being, we are still contemplating whether to build a web or mobile application. The justifications towards building a website would be that we have a lot of freedom to make the website fancy, and full with interesting and engaging animation that would attract people to use our application. Whereas, building a mobile application can provide users with easy access whenever they want to as most people would always have their smartphone in hand. But developing a mobile application means that we would have limited functions that can be implemented to the application as compared to web application. In addition to this, steep learning curves is to be expected as the team members have limited skills and unfamiliar with mobile development.
 
-**Aims & Audience**
+### 3.2 Aims & Audience
 
-The audience for this application is tourist or people who just want to learn about other cultures. It will have one major focus or main market which would be a user that are like the personas described below.
+The audience for this application is tourist or people who just want to learn about other cultures.
 
-**How is it different from other offerings?**
+### 3.3 How is it different from other offerings?
 
 The existing application that are in line with our objectives are: iGuide Forbidden City, JomJalanMalaysia and Visit Pahang. iGuide is only for someone who is visiting the Forbidden City. They provide interesting illustration for the map but it is not clickable and interactive. Whereas JomJalanMalaysia provides features like local attractions and chatroom to interact with local but it does not have that cultural sense implemented in the application. As mentioned, our main aim is to promote the different countries and and their cultures in our application. People are not informed of the races, ethnic and cultures of Malaysia in this app. Therefore, we believe that we could incorporate more information about the cultures of each country in the world. Visit Pahang is more elaborate and close to what we are trying to achieve. They have features like eat & drink, shopping, nature places to visit, transportations, events, etc. However, the way they display their information is a bit unorganized, the navigation is tacky and the application is hard to use. Taking this into inspirations, we hope that we can find a more suitable way where people can get to know other places and cultures intuitively and more gripping. We will also try to let users to have that sense of achievement when they unlocked a region or country.
+
+### 3.4 Social and mobile theory
+**Communication and social interactivity**
+
+This application will include this concept as we may incorporate crowdsourcing platform where users around the world can upload their videos about a particular place. This way, we can connect people by allowing them to share each other’s cultures and countries.
+
+**Connectivity**
+
+The application will allow users to stay connected for a long periods of time in the presence of internet. 
+Portability
+The application will be informed of the current location of the user by incorporating the Real-Time Location Tracking by Google .
+
+**Emotional Design **
+
+For Culture Fever, we will come out with engaging and interesting design of interface. All of the Norman’s three level design (Visceral emotional design, Behavioural emotional design and Reflective emotional design) must be fulfilled in order to create a positive experience to the users.
+
+## 4.0 Plan of Work
+
