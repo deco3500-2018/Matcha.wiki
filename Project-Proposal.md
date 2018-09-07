@@ -58,8 +58,8 @@ The application will be informed of the current location of the user by incorpor
 For Culture Fever, we will come out with engaging and interesting design of interface. All of the Norman’s three level design (Visceral emotional design, Behavioural emotional design and Reflective emotional design) must be fulfilled in order to create a positive experience to the users.
 
 ## 4.0 Plan of Work
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
+| Phases        | Methods to use| Plan of Week|
+| ------------  | ------------- | -----:|
+| **Initial Requirements & Design:** Obtaining the prospective users’ ideas and Identifying their needs about the system. Doing researches on previous studies, existing systems and analyze their advantages and disadvantages. Who are our target users? What features are important to them? How to make the system or product more interactive? Identifying design tools and develop initial designs (sketches).| ‘Quick and Dirty', Interviews/surveys, Creating personas, Producing the conceptual model or mental models, Workflow, Brainstorming the design| Week 8|
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
