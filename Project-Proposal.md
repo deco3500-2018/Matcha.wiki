@@ -53,9 +53,13 @@ The application will allow users to stay connected for a long periods of time in
 Portability
 The application will be informed of the current location of the user by incorporating the Real-Time Location Tracking by Google .
 
-**Emotional Design **
+**Emotional Design**
 
 For Culture Fever, we will come out with engaging and interesting design of interface. All of the Norman’s three level design (Visceral emotional design, Behavioural emotional design and Reflective emotional design) must be fulfilled in order to create a positive experience to the users.
 
 ## 4.0 Plan of Work
-
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
