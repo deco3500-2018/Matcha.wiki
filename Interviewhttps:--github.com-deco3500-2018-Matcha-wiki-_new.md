@@ -18,7 +18,7 @@
 * Transportation rules, some driver may not obey the rule. I found something difficult for me to understand when I just arrive in Australia, people have to say “Thank you” when they get off the bus even if they are leaving by the behind door. Does driver can really hear them?  
 * Some foreigners think Chinese are shy and not willing to talk. It depends on different personalities, not all of us are the same. Some people just keep silence because of English proficiency rather than personality
 
-`Participant 2	Muhamad(Egypt)`
+**`Participant 2	Muhamad(Egypt)`**
 * Yes, I’ve been to China. People there are kind, kind of traditional and open minded. I like Chinese culture… they have rules and they all obey it. 
 * It happens to me when I went to Saudi Arabia, some people are narrow minded and ignorance there.
 * When I arrive China at the very beginning, they are saying “nage nage…” which means “that”, however, it pronounced same like “nigger”, so I felt angry at that time. And there is something funny...I thought “a yi” are used to call people older than you to show respect, but actually, it is only for woman. But I called a old man “a yi” once before.
@@ -27,7 +27,7 @@
 * Maybe some sensitive topics related to politics or religions. For example, if western people came to our countries, they have to know drinking alcohol is prohibited in my country. 
 * My country is a muslim country, some foreigner always connect it to terrorists which is not true. 
 
-`Participant 3.    Vicky(China）`
+**`Participant 3.    Vicky(China）`**
 * Yes. I have been visit Korea last year, I think it is an interesting country that kimchi is available in every restaurant in Korea, and kimchi is the most representative culture in the Korean diet. However, for some foreigners, they may not be able to accept the strong taste of kimchi.
 * Yes, one thing that I remember most is that when you go to a Korean home, you have to take off your shoes. Not taking off your shoes is a very rude performance.
 *  Yes, in korea, there are many rules to drink. One time I was drinking with my friend’s parents, I only poured for myself, and my friend told me it was very unrespective in Korea. People must put one hand in the heart or the arm that pours the wine to my respect.
@@ -38,7 +38,7 @@
 
 
 
-`Participant 4.  Mina(Japan）`
+**`Participant 4.  Mina(Japan）`**
 * I have the experience of going abroad to Egypt. Egypt is a country with a long history. Before I went, I only knew that Egypt has many historical sites, but I don't know much about Egyptian culture and customs.
 * Yes, there are many things to note in Egypt. For example, many Egyptians think that "right is better than left" and right is auspicious. Do things from the right hand and the right foot. shake hands. Meal. The right hand must be used to deliver the item, and the right sleeve should be worn first. Wear your shoes and wear your right foot first.
 * Egypt is a country with a tipping culture. I ignored this at the beginning and caused some unpleasant misunderstandings.
