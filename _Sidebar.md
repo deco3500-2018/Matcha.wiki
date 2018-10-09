@@ -1,4 +1,6 @@
 ### The Team
+Team Details
+
 ### Research
 ### Requirements Identification
 ### Low-fidelity Prototype
