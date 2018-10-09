@@ -1,4 +1,4 @@
-## Interview questions: 
+### Interview questions: 
 1. Have you ever been to other countries? (Follow up: What was it? What do you think of the people over there and their culture?)
 1. Have you ever encounter any culture barriers? Be specific. 
 1. Have you ever felt offended or offended someone/culture by wrongly saying things or misunderstood their body language/gestures?
