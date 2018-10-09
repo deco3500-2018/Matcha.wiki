@@ -9,7 +9,7 @@
 
 ***
 ### Interview transcirpts
-`Participant 1	Maggie(China)`
+**`Participant 1	Maggie(China)`**
 * I went to Thailand last semester for the bachelor graduation traveling. It is a Buddhist country and people there are easy going and warm hearted.
 * In Thailand, you should give tips, but we don’t do this in my country. It confused me... I don’t know how much I should give to them and I always forget.
 * In some shops, we are required to take off our shoes but I didn’t follow the rules at the beginning. About the gesture, we put the thumbs up to express thank you, while Thailand people put their palms together and take a bow.
