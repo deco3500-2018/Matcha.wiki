@@ -9,7 +9,7 @@
 ***
 
 #### Requirements Identification
-* [Interviews - International Tourists](https://github.com/deco3500-2018/Matcha/wiki/Interview)
+* [Interviews - International Tourists](https://github.com/deco3500-2018/Matcha/wiki/Interview-for-International-Tourists)
 
 ***
 
