@@ -6,3 +6,6 @@
 1. Would you be interested to have an application that is specially designed for you to be able to learn different gestures or body languages other countries use?
 1. The country you live now, are the tourists having difficulties to understand your cultural norms? What kind of difficulties?
 1. What stereotypes foreigners have for your countries that you would like to clarify? 
+
+***
+
