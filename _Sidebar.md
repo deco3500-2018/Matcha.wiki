@@ -22,6 +22,7 @@
 ***
 
 #### Design 
+* Design Process
 * Low-fidelity Prototype
 
 ***
