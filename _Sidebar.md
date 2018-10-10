@@ -14,7 +14,10 @@ Process Description
 ***
 
 #### Requirements Identification
-
+* Affinity Diagram
+* Stakeholder Map
+* Workflow Diagram
+* Conceptual Model
 
 ***
 
