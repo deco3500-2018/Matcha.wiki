@@ -22,16 +22,19 @@ She is a second-year postgraduate student in Interaction Design. During the stud
 * The leader will be responsible for compiling an agenda and directing the smooth flow of the meeting.
 * Natural leadership will evolve over time, and this working agreement shall be edited to accommodate such future logistical changes. 
 
+**UX/UI designer**
 * Designing graphics user interface elements such as navigation bar, tabwith icons.
 * Communicating to team members to design the prototype.
 * Gathering user information and collecting user evaluation, in collaboration with other team members. 
 * Illustrating design ideas by drawing interaction flows, wireframes, storyboard, sitemap. 
 
+**Content Creater**
 * Responsible for creating, curating, editing and managing content.
 * Serves to provide valuable information to the audience (readers, viewers or listeners, depending on the format of the content).	
 * Create original content, primarily for online platforms. 
 * Responsible for planning and creating content such as blogging, photography, video and video editing, graphic design, etc.
 
+**Programmer**
 * Collaborating with UI&UX designer and content creator to produce software design.
 * Transforming software designs and specifications into functioning code according to appropriate programming language.
 * Test code periodically to ensure the code produces the desirable results and perform debugging when it is necessary.
