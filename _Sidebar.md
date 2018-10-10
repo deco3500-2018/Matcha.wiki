@@ -6,7 +6,7 @@
 ***
 
 #### Research
-Process Description
+* Research Process
 * [Interviews - International Tourists](https://github.com/deco3500-2018/Matcha/wiki/Interview-for-International-Tourists)
 * Questionnaire - International Tourists
 * Academic Papers
@@ -21,15 +21,18 @@ Process Description
 
 ***
 
-#### Low-fidelity Prototype
+#### Design 
+* Low-fidelity Prototype
 
 ***
 
-#### Medium-fidelity Prototype
+#### Iteration & Evaluation 1
+* Medium - fidelity Prototype
 
 ***
 
-#### High-fidelity Prototype
+#### Iteration & Evaluation 2
+* High-fidelity Prototype
 
 ***
 
