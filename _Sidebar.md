@@ -9,8 +9,7 @@
 * Research Process
 * [Interviews - International Tourists](https://github.com/deco3500-2018/Matcha/wiki/Interview-for-International-Tourists)
 * Questionnaire - International Tourists
-* Academic Papers
-* Existing Applications
+* [Academic Wrok & Existing Applications](https://github.com/deco3500-2018/Matcha/wiki/Academic-Work-&-Existing-Applications)
 ***
 
 #### Requirements Identification
