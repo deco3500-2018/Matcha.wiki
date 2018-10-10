@@ -1,4 +1,4 @@
-### Team Introduction
+## Team Introduction
 
 **Nur Aisyah – Team leader/Graphic Designer**
 She has been doing a lot of web development projects during her study and work with many graphic design projects as well. She has the skill sets (HTML, CSS, any front-end framework, Laravel framework, MySQL, database design) to build a complete website system with beautiful interfaces. She hopes that the prototype that will be built to fulfill the team's aspirations of how it is going to look.
@@ -12,8 +12,7 @@ Last semester, she learned HTML, CSS, Javascript, and python. She also has famil
 **Jiawei Liu - UX/UI designer**
 She is a second-year postgraduate student in Interaction Design. During the study of Business for her bachelor degree, she found her interests in graphics and interaction design. Based on what she learned last semester, she can use some basic HTML/CSS/JavaScript and familiar with the process of interaction design and user evaluation methods. Her goals for this course is to work in a team with a collaborative manner and get to know more about human-centered interactive design processes and methods.
 
-***
-### Team Duties
+## Team Duties
 **Team Manager**
 * Ensuring all team members be on the right track. 
 * Leads and advises the team regarding best practices throughout the project timeline as well as guiding the team when there are emerging threats and opportunities
