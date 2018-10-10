@@ -1,6 +1,6 @@
 #### The Team
 * Team Details
-* Concept Statement
+* [Concept Statement](https://github.com/deco3500-2018/Matcha/wiki/Concept-Statement)
 * [Project Proposal](https://github.com/deco3500-2018/Matcha/wiki/Project-Proposal)
 
 ***
