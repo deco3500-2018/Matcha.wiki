@@ -1,4 +1,4 @@
-### Interview questions: 
+## Interview questions: 
 1. Have you ever been to other countries? (Follow up: What was it? What do you think of the people over there and their culture?)
 1. Have you ever encounter any culture barriers? Be specific. 
 1. Have you ever felt offended or offended someone/culture by wrongly saying things or misunderstood their body language/gestures?
@@ -8,7 +8,7 @@
 1. What stereotypes foreigners have for your countries that you would like to clarify? 
 
 ***
-### Interview transcirpts
+## Interview transcirpts
 **`Participant 1	Maggie(China)`**
 * I went to Thailand last semester for the bachelor graduation traveling. It is a Buddhist country and people there are easy going and warm hearted.
 * In Thailand, you should give tips, but we don’t do this in my country. It confused me... I don’t know how much I should give to them and I always forget.
