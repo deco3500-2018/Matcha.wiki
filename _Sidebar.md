@@ -27,7 +27,7 @@
 ***
 
 #### Iteration & Evaluation 1
-* Medium - fidelity Prototype
+* Medium-fidelity Prototype
 
 ***
 
