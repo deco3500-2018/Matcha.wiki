@@ -1,4 +1,5 @@
-Over 70% of U.S. travelers agree that they “always” use their smartphones when traveling, up from 41% in 2015. Travelers most frequently use their mobile devices to research activities or attractions, to locate shopping areas and restaurants, or to look up directions. (Google Consumer Insights, 2018) https://www.trekksoft.com/en/blog/65-travel-tourism-statistics-for-2019
+Over 70% of U.S. travelers agree that they “always” use their smartphones when traveling, up from 41% in 2015. Travelers most frequently use their mobile devices to research activities or attractions, to locate shopping areas and restaurants, or to look up directions. (Google Consumer Insights, 2018) 
+https://www.trekksoft.com/en/blog/65-travel-tourism-statistics-for-2019
 http://www.dcsplus.net/blog/how-are-mobile-apps-changing-travel-habits 
 https://worldtravelers.org/travel-tips-cultural.asp 
 http://www.dtic.mil/dtic/tr/fulltext/u2/a565311.pdf 
