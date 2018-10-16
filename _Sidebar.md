@@ -23,17 +23,16 @@
 #### Design 
 * Design Process
 * Low-fidelity Prototype
-
 ***
 
 #### Iteration & Evaluation 1
 * Medium-fidelity Prototype
-
+* User Testing and Evaluation
 ***
 
 #### Iteration & Evaluation 2
 * High-fidelity Prototype
-
+* User Testing and Evaluation
 ***
 
 #### Promotional Materials
