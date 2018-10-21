@@ -6,7 +6,7 @@
 ***
 
 #### Research
-* Research Process(https://github.com/deco3500-2018/Matcha/wiki/Research Process)
+* Research Process
 * [Interviews - International Tourists](https://github.com/deco3500-2018/Matcha/wiki/Interview-for-International-Tourists)
 * Questionnaire - International Tourists
 * [Academic Wrok & Existing Applications](https://github.com/deco3500-2018/Matcha/wiki/Academic-Work-&-Existing-Applications)
