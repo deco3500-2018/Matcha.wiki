@@ -28,8 +28,13 @@ Next Sprint:
 
 # Nur Syafiqah
 Individual Contributions This Sprint:
-*
+* Covers the Database information for the prototype.
+* Prepared the survey questions to collect supporting data.
+* Conducting user testing on the prototype.
 
 Next Sprint:
-* 
+* Continues on database information.
+* Provide information to Aisyah on 'About Us' page.
+* Conducting the survey.
+* Prepare for the usability testing
 
