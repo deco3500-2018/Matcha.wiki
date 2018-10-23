@@ -22,12 +22,12 @@
 
 #### Stand-up Week 9
 * Meeting/Stand-up outcomes
-* Progress and Contributions
+* [Progress and Contributions](https://github.com/deco3500-2018/Matcha/wiki/Contributions-Week-9) 
 ***
 
 #### Stand-up Week 11
 * Meeting/Stand-up outcomes
-* Progress and Contributions
+* [Progress and Contributions](https://github.com/deco3500-2018/Matcha/wiki/Contributions-Week-11)
 ***
 
 #### Design 
