@@ -20,6 +20,16 @@
 
 ***
 
+#### Stand-up Week 9
+* Meeting/Stand-up outcomes
+* Progress and Contributions
+***
+
+#### Stand-up Week 11
+* Meeting/Stand-up outcomes
+* Progress and Contributions
+***
+
 #### Design 
 * Design Process
 * Low-fidelity Prototype
