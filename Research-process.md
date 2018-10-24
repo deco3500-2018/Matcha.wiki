@@ -7,3 +7,5 @@ This chapter will give some introduction based on the existing culture websites 
 ## CultureMee(Website)
 CultureMee is a website and application which help travelers navigate other cultures so that people can always prepared for local do’s and don’ts like thus when traveling. It provides crowdsourced culture videos from locals and visitors to bring culture to life. 
 CultureMee has two aims: bring culture to life and provide various videos to bring culture to the world. They engaging culture content brings culture to user’s daily life and open people’s eyes to the world around users. And users can learn different cultures by looking through those fantastic videos.
+
+![](https://github.com/deco3500-2018/Matcha/blob/master/Jietu20181021-185052%402x.jpg)
