@@ -51,6 +51,7 @@
 * User Testing and Evaluation
 ***
 
-#### Promotional Materials
-
+#### Showcase & Proof of Concept
+* [Conference Poster](https://github.com/deco3500-2018/Matcha/wiki/Contributions-Week-9) 
+* [Proof of Concept](https://github.com/deco3500-2018/Matcha/wiki/Contributions-Week-9) 
 ***
