@@ -14,7 +14,7 @@
 ***
 
 #### Requirements Identification
-* Affinity Diagram
+* [Affinity Diagram](https://github.com/deco3500-2018/Matcha/wiki/Affinity-diagram)
 * Stakeholder Map
 * Workflow Diagram
 * Conceptual Model
