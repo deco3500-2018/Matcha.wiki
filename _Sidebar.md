@@ -1,11 +1,12 @@
 #### The Team
 * [Team Details](https://github.com/deco3500-2018/Matcha/wiki/Team-Details)
-* [Concept Statement](https://github.com/deco3500-2018/Matcha/wiki/Concept-Statement)
 * [Project Proposal](https://github.com/deco3500-2018/Matcha/wiki/Project-Proposal)
+* [Major Changes to Concept Statement](https://github.com/deco3500-2018/Matcha/wiki/Concept-Statement)
+
 
 ***
-
 #### Research
+`10/09/2018 - 16/09/2018`
 * [Research Process](https://github.com/deco3500-2018/Matcha/wiki/Research-process)
 * [Interviews - International Tourists](https://github.com/deco3500-2018/Matcha/wiki/Interview-for-International-Tourists)
 * Questionnaire - International Tourists
@@ -20,27 +21,32 @@
 
 ***
 
+#### Design 
+* Design Process
+* Low-fidelity Prototype (Glitch.com)
+***
+
 #### Stand-up Week 9
+`17/09/2018 - 23/09/2018`
 * Meeting/Stand-up outcomes
 * [Progress and Contributions](https://github.com/deco3500-2018/Matcha/wiki/Contributions-Week-9) 
 ***
 
-#### Stand-up Week 11
-* Meeting/Stand-up outcomes
-* [Progress and Contributions](https://github.com/deco3500-2018/Matcha/wiki/Contributions-Week-11)
-***
-
-#### Design 
-* Design Process
-* Low-fidelity Prototype
-***
-
 #### Iteration & Evaluation 1
+`01/10/2018 - 07/10/2018`
+* Technology Stack for Web Application
 * Medium-fidelity Prototype
 * User Testing and Evaluation
 ***
 
+#### Stand-up Week 11
+`08/10/2018 - 14/10/2018`
+* Meeting/Stand-up outcomes
+* [Progress and Contributions](https://github.com/deco3500-2018/Matcha/wiki/Contributions-Week-11)
+***
+
 #### Iteration & Evaluation 2
+`15/10/2018 - 21/10/2018`
 * High-fidelity Prototype
 * User Testing and Evaluation
 ***
