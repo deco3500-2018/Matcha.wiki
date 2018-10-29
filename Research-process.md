@@ -1,5 +1,6 @@
 # Research process
 This section describes the process as a preliminary study of the project team effectively taken to provide an explanation. Each program will have a clear description. Then, the study will provide a simplified view of a process, the process will make it easier to understand.
+![](https://github.com/deco3500-2018/Matcha/blob/master/Jietu20181029-181737%402x.jpg)
 ## Domain identification
 Domain selection is the beginning of the research phase of the project team. When we decided to use our project as a cultural barrier, we hope that this website can help people know what is not going to be done in this country, what behavior or body language is in their country and other countries when visiting other countries. The country has different meanings. Understanding the culture of a country that has not been visited is not only respect for local people and customs, but also can reduce many unnecessary misunderstandings and conflicts for users themselves.
 ## Study existing work
