@@ -1,1 +1,2 @@
-![](https://github.com/deco3500-2018/Matcha/blob/master/Affinity%20diagram.png)
+![Affinity diagram](https://github.com/deco3500-2018/Matcha/blob/master/Affinity%20diagram.png)
+This is our group's affinity diagram. The themes we identified are target users, culture barriers expression, perceived benefits, application feature expectation, and  motivation to use our application. This process helped our group organize the responses we got. This work helped us brainstorm for the project. Also, it helped us visualize the data, in a way that we could gain deeper insights and decide to which design direction our application should move towards. 
