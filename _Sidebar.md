@@ -28,7 +28,7 @@
 
 #### Stand-up Week 9
 `17/09/2018 - 23/09/2018`
-* Meeting/Stand-up outcomes
+* [Meeting/Stand-up outcomes](https://github.com/deco3500-2018/Matcha/wiki/Stand-Up-Week-9)
 * [Progress and Contributions](https://github.com/deco3500-2018/Matcha/wiki/Contributions-Week-9) 
 ***
 
