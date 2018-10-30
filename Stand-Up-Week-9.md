@@ -12,4 +12,8 @@
 
 ## Stand-up Outcomes
 * Lorna advised for a more effective way to plot the questions for interview/questionnaires. 
-`Did you ever do research on the culture specifically the do's and don'ts to make sure you do not offend the culture when you are in a foreign country?`
+> `Did you ever do research on the culture specifically the do's and don'ts to make sure you do not offend the culture when you are in a foreign country? (Yes or No questions)`
+>
+> `If yes, can you provide examples? (open-ended question)`
+* The vague nature of upvote/downvote button may be ineffective, do more research on how we can further implement this feature to maximize its potential to gain accurate results
+* Allow user to compare cultures between two countries may be useful
