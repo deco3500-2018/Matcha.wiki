@@ -14,10 +14,13 @@ Next Sprint:
 
 # Jiaxin Ai
 Individual Contributions This Sprint:
-* 
-
+* Generate interview questions and got feedback from Lorna in terms of questions settings. 
+* Make the Medium-fidelity prototype and user evaluation(questionnaire and interviews)
+* Conduct user testing with Jiawei Liu and gather user feedback.
+* Analyze the feedbacks from the Medium-fidelity prototype.
 Next Sprint:
-* 
+* Provide design process and document for GitHub.
+* Finish the user testing and evaluation.
 
 # Jiawei Liu
 Individual Contributions This Sprint:
