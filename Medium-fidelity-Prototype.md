@@ -10,14 +10,21 @@ Figure2-Discover page
 This page will randomly recommend interesting and useful cultural differences to users of the website. Users can master new knowledge while browsing the web. This process is not only useful but also interesting. Users can feel different. The impact and interest that culture brings to him.
 ## 3.Discuss page
 ![](https://github.com/deco3500-2018/Matcha/blob/master/Medium-fidelity%20Prototype6.jpg)
-Figure3-Discover page
+### Figure3-Discover page
 In discuss page, users could choose "random browsing" or "select a country" to explore more information about cultural differences.
 ![](https://github.com/deco3500-2018/Matcha/blob/master/Medium-fidelity%20Prototype7.jpg)
-Figure4-Discover page-Select a country
+### Figure4-Discover page-Select a country
 If user click "select a country", they can choose the country's name that they want to know more about it, then they can see there are two sections for them to check. They can see the traveler's travel experience about going to that country, see how these travelers think and understand the culture of the country, and look at the descriptions and suggestions of local people in the country about their national culture. Helping travelers know a country in advance, and giving these travelers an opportunity to talk to others about their travels.
 ![](https://github.com/deco3500-2018/Matcha/blob/master/Medium-fidelity%20Prototype8.jpg)
-Figure5-Discover page-Random browsing
+### Figure5-Discover page-Random browsing
 This section is designed to help those who want to travel, but don't know which country they are going to contact with other cultures. They can be interested in a country or cultural system while watching other people discuss different cultures.
+4.Sign up and log in
 ![](https://github.com/deco3500-2018/Matcha/blob/master/Medium-fidelity%20Prototype2.jpg)
+### Figure6-Sign up
 ![](https://github.com/deco3500-2018/Matcha/blob/master/Medium-fidelity%20Prototype3.jpg)
+### Figure7-User's homepage
+In this page, the user can check their profile, collection and travel map.
+It is a good place for users to save the information they want to remember on the website and check where they have visited before.
 ![](https://github.com/deco3500-2018/Matcha/blob/master/Medium-fidelity%20Prototype4.jpg)
+### Figure8-My pofile
+At this page, users can save and change their username; Set an introduction of themselves which can help other users know more about it; And select the country where they came from.
