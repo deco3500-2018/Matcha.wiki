@@ -30,3 +30,17 @@ Overall, the survey successfully been held. The total of responses that we got i
 ![Gender](https://github.com/deco3500-2018/Matcha/blob/master/9.PNG)
 
 ### Q3
+![country](https://github.com/deco3500-2018/Matcha/blob/master/10.PNG)
+
+### Q4
+![travelling abroad](https://github.com/deco3500-2018/Matcha/blob/master/1.PNG)
+
+### Q5
+![often travelling](https://github.com/deco3500-2018/Matcha/blob/master/2.PNG)
+
+### Q6
+![cultural difficulties](https://github.com/deco3500-2018/Matcha/blob/master/3.PNG)
+
+### Q7
+### Q8
+### Q9
