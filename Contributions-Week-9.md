@@ -13,10 +13,15 @@ Next Sprint:
 
 # Jiaxin Ai
 Individual Contributions:
-* 
+* Generate and conduct interviews to get further feedback from target users.
+* Create low fidelity prototype.
+* Finish research process and do further research.
+* Make user evaluation's questionnaire and interviews.
 
 Next Sprint:
-* 
+* Working on medium fidelity prototype.
+* Compete for the document of the design process.
+* Do medium fidelity prototype and user evaluation.
 
 # Jiawei Liu
 Individual Contributions:
