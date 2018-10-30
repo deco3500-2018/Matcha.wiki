@@ -5,3 +5,4 @@
   * Will our application be regard as an acceptable source? [Assessing the Viability of the Urban Dictionary as a Resource for Slang](https://www.cs.ubc.ca/~carenini/TEACHING/CPSC503-16/FINAL-REPORTS-07/BradSwerdfeger-FinalPaper-1.pdf) and [Open Access Emo, love and god: making sense of Urban Dictionary, a crowd-sourced online dictionary](http://rsos.royalsocietypublishing.org/content/5/5/172320)
   * Impact of cultural and social norms on entrepreneurship in the EU can be read [here](https://www.researchgate.net/publication/275081543_Impact_of_Cultural_and_Social_Norms_on_Entrepreneurship_in_the_EU_Cross_-Country_Evidence_based_on_GEM_Survey_Results 
 )
+  * The existence of [Urban Dictionary](https://www.urbandictionary.com/) and [Stack Exchange](https://stackexchange.com/) proved the success use of 'wisdom of the crowd' where we collect informations from a group of willing individuals
