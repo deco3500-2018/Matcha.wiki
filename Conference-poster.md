@@ -1,1 +1,1 @@
-![](https://github.com/deco3500-2018/Matcha/blob/master/poster-large.pdf)
+![](https://github.com/deco3500-2018/Matcha/blob/master/poster-final.jpg)
