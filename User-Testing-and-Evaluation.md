@@ -9,6 +9,25 @@ Task Objective 1: Complete the browsing of the Explore page.
 Task Objective 2: Complete the operation of the discussion page and browse the specific content of the two sections（Random browsing and Select a country).
 Task Objective 3: Complete the registration and login of the website, and enter the personal page to view the details of the individual.
 # 3. Survey Question Evaluation
+In order to better evaluate the prototype, I prepared a questionnaire for this user test, and I will investigate the user's satisfaction with the prototype from these aspects.
+Q1: The prototype provides understandable contents for you? (Agree:1, Disagree:5)
+From the result, it can be found that most users think the website content is easy for them to understand, where over 50% of the respondents select strongly agree or agree on the question. 
+Q2: To what extent your satisfaction with Physical Interaction design of the prototype? (Very unsatisfied:1, Very satisfied:5)
+From the result, it shows that a large proportion of the respondents suggest that they satisfied with the physical interaction of this prototype. This means that the physical interaction design is good to use for most of the users. 
+Q3: How would you rate the aesthetic aspects of the prototype? (Very low:1, Very high:5)
+From the result, it suggests that all of the users are satisfied with the aesthetic aspects to the design of the website prototype, as the respondents all select satisfied. 
+Q4: How would you rate the functionality of the website? (Very low, Very high)
+Based on the final result, most of the users provide high ratings to the functionalities of the website prototype, and it means that those users think that the website’s functions are with high quality. 
+Q5: How would you rate the enjoyment of this prototype? (Very low:1, Very high:5)
+According to the result of this question, it can be found that most users select the satisfied and kind of satisfying options, which takes up 71.4% and 28.6% of the respondents’ feedback. 
+Q6: What do you think about the difficulty of using this prototype? (Very easy:1, Very hard:5)
+For question 3, the result indicates that the majority of the users form two opposing views on the level of difficulty. Many respondents suggest it is easy to complete using the prototype while there are many users think it is difficult to achieve. This suggests that the functions and user interfaces can be difficult to use for those with little experiences. 
+Q7: Will you use this prototype frequently? ( Very frequent:1, Not often used:5)
+According to the result, the result shows that most users will use this prototype frequently or sometimes. This indicates that the prototype is enough attractive to users.
 # 4. Interview Question Evaluation
+Q1. Do you think the system has met your demands?
+Q2. Do the content and the navigation make sense? Compared with the similar other websites?
+Q3. What do you think the UI design? (color chosen, icon, font)?
+Q4. What are your opinions on the functionality?
 # 5. Survey Result Analysis
 # 6. Interview Result Analysis
