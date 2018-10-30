@@ -22,7 +22,7 @@
 ***
 
 #### Design 
-* Design Process
+* [Design Process](https://github.com/deco3500-2018/Matcha/wiki/Design-Process)
 * [Low-fidelity Prototype](https://github.com/deco3500-2018/Matcha/wiki/Low-fidelity-Prototype)
 ***
 
