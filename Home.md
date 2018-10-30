@@ -1,6 +1,6 @@
 # 👩🏻‍🌾👩🏻‍🌾👩🏻‍🌾👩🏻‍🌾 
 
-This is content of our WIKI, please see sidebar for a more complete documentation of our work.
+This is the content of our WIKI, please see sidebar for a more complete documentation of our work and smooth navigation for readability
 
 # Team Matcha
 Aisyah Hanifiah
@@ -56,6 +56,20 @@ At zone level, you must have UQ account to access the website. At application le
 `email: terry@live.com
 password: secret` to access all features in Culture Fever
 
+#### Areas of social and mobile theory
+**Communication and social interactivity**
+
+This application include this concept as we incorporate crowdsourcing platform where users around the world can add new experiences/definitions and vote definitions from other users. This way, we can connect people by allowing them to interact with each other’s cultures and countries using 'Add new experience' and 'Upvote/Downvote' functionality. The 'Upvote/Downvote' function is where we can measure the acceptability of a definition and the accuracy by allowing only locals to vote.
+
+**Emotional Design**
+
+For Culture Fever, we came out with engaging and interesting design of interface. All of the Norman’s three level design (Visceral emotional design, Behavioural emotional design and Reflective emotional design) must be fulfilled in order to create a positive experience to the users. The users will experience enjoyable interface along with feeling of safeness and security. Successful designs must incorporate users requirements as well as attend their emotional/aesthetic needs.
+
+**Social Media**
+
+Allow user to share the content of Culture Fever to their media social to widen the audience and increase website traffic. Users are able to interact with other users from outside the application easily with just a click of a button from their preferred medium like Facebook, Instagram and others.
+
+
 # Summary
 ### Problem Space
 **Cultural barriers** occurs when individuals from different cultures are unable to understand each other’s cultural norms, religious beliefs and daily practices resulting in communication breakdown and inconveniences. Fast cultural adjustments for someone outside one’s culture is crucial to promote better social inclusion in the community. Two important aspects of just about any given culture is its **code of etiquette** and its **use of body language**.
@@ -84,7 +98,8 @@ The ideal solution is a web application that allows its user to look up the use 
 * [Affinity Diagram](https://github.com/deco3500-2018/Matcha/wiki/Affinity-diagram)
 * [Stakeholder Map](https://github.com/deco3500-2018/Matcha/wiki/Stakeholder-map)
 * [Storyboard](https://github.com/deco3500-2018/Matcha/wiki/Storyboard)
-* Conceptual Model
+* [Conceptual Model](https://github.com/deco3500-2018/Matcha/wiki/Conceptual-model)
+
 
 #### Design 
 * [Design Process](https://github.com/deco3500-2018/Matcha/wiki/Design-Process)
@@ -103,12 +118,10 @@ The ideal solution is a web application that allows its user to look up the use 
 
 #### Stand-up Week 11
 `08/10/2018 - 14/10/2018`
-* Meeting/Stand-up outcomes
+* [Meeting/Stand-up outcomes](https://github.com/deco3500-2018/Matcha/wiki/Stand-Up-Week-11)
 * [Progress and Contributions](https://github.com/deco3500-2018/Matcha/wiki/Contributions-Week-11)
 
 #### Iteration & Evaluation 2
 `15/10/2018 - 21/10/2018`
 * [High-fidelity Prototype](https://github.com/deco3500-2018/Matcha/wiki/High-fidelity-prototype)
 * [User Testing and Evaluation](https://github.com/deco3500-2018/Matcha/wiki/High-fidelity-user-testing)
-
-
