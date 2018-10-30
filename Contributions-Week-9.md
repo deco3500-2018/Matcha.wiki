@@ -1,26 +1,25 @@
 # Nur Aisyah
-Individual Contributions This Sprint:
+Individual Contributions:
 * Edited the homepage.
-* Created content for communities page.
+* Created dummy content for homepage page.
 * Designed and developed content for every channel in every community.
-* Created the zone with the help from Lorna and tutors.
-* Our (current) prototype can be found here.
-* This current prototype will be used for all user testings from now on.
-* Performed user testing for Sprint 4. The raw data and results can be found here.
+* Glitch prototype can be found [here](https://cautious-lyre.glitch.me/).
+* This current prototype will be used for next sprint user testings.
+* Dropdown animation on homepage
 
 Next Sprint:
-* Changing our website's access to be available to the public so everyone who views the link can view it without a UQ account.
-* Start on our prototype's 'About' page. This is to house our prototype and promotional material.
+* Create database structure
+* Make the website dynamic by using PHP
 
 # Jiaxin Ai
-Individual Contributions This Sprint:
+Individual Contributions:
 * 
 
 Next Sprint:
 * 
 
 # Jiawei Liu
-Individual Contributions This Sprint:
+Individual Contributions:
 * Generate and conduct interviews to get further feedback from target users.
 * Draw affinity diagram to gain deeper insights and decide project design direction.
 * Draw stakeholder maps to determine the real needs.
@@ -33,14 +32,14 @@ Next Sprint:
 * Reflect on the user evaluation and improve the prototype. 
 
 # Nur Syafiqah
-Individual Contributions This Sprint:
-* Covers the Database information for the prototype.
+Individual Contributions:
+* Covers the database information for the prototype.
 * Prepared the survey questions to collect supporting data.
 * Conducting user testing on the prototype.
 
 Next Sprint:
 * Continues on database information.
-* Provide information to Aisyah on 'About Us' page.
+* Develop 'About Us' page.
 * Conducting the survey.
 * Prepare for the usability testing
 
