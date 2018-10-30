@@ -23,7 +23,7 @@
 
 #### Design 
 * Design Process
-* Low-fidelity Prototype (Glitch.com)
+* [Low-fidelity Prototype](https://github.com/deco3500-2018/Matcha/wiki/Low-fidelity-Prototype)
 ***
 
 #### Stand-up Week 9
