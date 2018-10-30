@@ -56,7 +56,7 @@ At zone level, you must have UQ account to access the website. At application le
 `email: terry@live.com
 password: secret` to access all features in Culture Fever
 
-#### Areas of social and mobile theory
+## Areas of social and mobile theory
 **Communication and social interactivity**
 
 This application include this concept as we incorporate crowdsourcing platform where users around the world can add new experiences/definitions and vote definitions from other users. This way, we can connect people by allowing them to interact with each other’s cultures and countries using 'Add new experience' and 'Upvote/Downvote' functionality. The 'Upvote/Downvote' function is where we can measure the acceptability of a definition and the accuracy by allowing only locals to vote.
