@@ -40,6 +40,11 @@ If there are no other questions, we will tell the participant that this testing 
 1. I can understand. However, I am a little confused about the flows. Are we supposed to browse randomly or with a specific order?
 
 **Participant 3**
+1. A cultural comparison website, including countries, body gestures, and etiquettes.
+1. Yes, I would. The information could be helpful to avoid conflict situations.
+1. I think the word "culture" is too big. I can improve the communication with people from other countries on this website. However, I cannot acquire other parts of culture such as heritage.
+1. I recommend adding more information related to traveling spots, cultural heritage, food introduction, and so on.
+1. I can understand it very well. It has a good design.
 
 
 # User testing images
