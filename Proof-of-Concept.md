@@ -28,6 +28,6 @@ The link to the interactive prototype is [here](https://matcha.uqcloud.net/). Yo
 > * Compare cultures between two chosen countries
 >
 >
-> **Limited functionality features**
+> **Limited functionality features:**
 > * Upvote/downvote button
 > * Media social sharing button
