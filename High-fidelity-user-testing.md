@@ -30,7 +30,6 @@ If there are no other questions, we will tell the participant that this testing 
 
 
 Participant 1 
-![](https://github.com/deco3500-2018/Matcha/blob/master/user%201.JPG)
 I think the website allows us know different cultures in different countries
 Yes, the language is not only thing mattered, this website introduces us something of body language differences, for example, nodding
 Maybe it can add some simple greeting language for basic communication 
@@ -39,8 +38,10 @@ Add video to show more clearly explanation
 I think its too simple, no unneccessary information
 
 Participant 2
-![](https://github.com/deco3500-2018/Matcha/blob/master/user%202.JPG)
-
 Participant 3
+
+# User testing images
+![](https://github.com/deco3500-2018/Matcha/blob/master/user%201.JPG)
+![](https://github.com/deco3500-2018/Matcha/blob/master/user%202.JPG)
 ![](https://github.com/deco3500-2018/Matcha/blob/master/user%203.JPG)
 
