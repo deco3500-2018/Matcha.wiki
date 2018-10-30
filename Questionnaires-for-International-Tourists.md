@@ -50,4 +50,12 @@ Overall, the survey successfully been held. The total of responses that we got i
 ### Q9
 ![](https://github.com/deco3500-2018/Matcha/blob/master/6.PNG)
 
-### Q9
+### Q10
+![](https://github.com/deco3500-2018/Matcha/blob/master/11.PNG)
+
+### Q11
+![](https://github.com/deco3500-2018/Matcha/blob/master/12.PNG)
+![](https://github.com/deco3500-2018/Matcha/blob/master/13.PNG)
+
+### Q12
+![](https://github.com/deco3500-2018/Matcha/blob/master/7.PNG)
