@@ -47,7 +47,7 @@
 
 #### Iteration & Evaluation 2
 `15/10/2018 - 21/10/2018`
-* High-fidelity Prototype
+* [High-fidelity Prototype](https://github.com/deco3500-2018/Matcha/wiki/High-fidelity-prototype)
 * [User Testing and Evaluation](https://github.com/deco3500-2018/Matcha/wiki/High-fidelity-user-testing)
 ***
 
