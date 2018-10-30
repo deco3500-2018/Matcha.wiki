@@ -25,8 +25,7 @@ If there are no other questions, we will tell the participant that this testing 
 1. What feature would you change/add/delete to this website?
 1. How well do you understand the gestures based on the website?
 
-
-**Participant 1 **
+**Participant 1**
 1. I think the website allows us to know different cultures in different countries.
 1. Yes, the language is not only thing mattered when I go traveling. This website introduces me language differences which I cannot find on the other website.
 1. Yes, but I think you can add videos to show more clearly explanation
