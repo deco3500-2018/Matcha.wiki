@@ -41,7 +41,7 @@
 
 #### Stand-up Week 11
 `08/10/2018 - 14/10/2018`
-* Meeting/Stand-up outcomes
+* [Meeting/Stand-up outcomes](https://github.com/deco3500-2018/Matcha/wiki/Stand-Up-Week-11)
 * [Progress and Contributions](https://github.com/deco3500-2018/Matcha/wiki/Contributions-Week-11)
 ***
 
