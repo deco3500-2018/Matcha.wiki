@@ -31,3 +31,9 @@ The link to the interactive prototype is [here](https://matcha.uqcloud.net/). Yo
 > **Limited functionality features:**
 > * Upvote/downvote button
 > * Media social sharing button
+> * Edit user profile
+
+## Log in credentials
+At zone level, you must have UQ account to access the website. At application level, you will either register yourself or use the existing user account.
+`email: terry@live.com
+password: secret` to access all features in Culture Fever
