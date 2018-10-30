@@ -56,6 +56,9 @@ At zone level, you must have UQ account to access the website. At application le
 `email: terry@live.com
 password: secret` to access all features in Culture Fever
 
+#### Source code
+Source code can be found at 'culturefever' folder on our repository.
+
 ## Areas of social and mobile theory
 **Communication and social interactivity**
 
