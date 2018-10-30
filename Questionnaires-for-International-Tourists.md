@@ -42,5 +42,12 @@ Overall, the survey successfully been held. The total of responses that we got i
 ![cultural difficulties](https://github.com/deco3500-2018/Matcha/blob/master/3.PNG)
 
 ### Q7
+![difficulties](https://github.com/deco3500-2018/Matcha/blob/master/4.PNG)
+
 ### Q8
+![](https://github.com/deco3500-2018/Matcha/blob/master/5.PNG)
+
+### Q9
+![](https://github.com/deco3500-2018/Matcha/blob/master/6.PNG)
+
 ### Q9
