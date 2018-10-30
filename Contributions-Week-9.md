@@ -25,6 +25,7 @@ Individual Contributions This Sprint:
 * Draw affinity diagram to gain deeper insights and decide project design direction.
 * Draw stakeholder maps to determine the real needs.
 * Draw storyboard to visualize the concept.
+* Document the conceptual model which refers to our domain and for the future prototype design. 
 
 Next Sprint:
 * 
