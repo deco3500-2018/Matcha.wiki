@@ -33,8 +33,10 @@ Next Sprint:
 
 # Nur Syafiqah
 Individual Contributions This Sprint:
-*
+* Revise the usability testing task sheet with Lorna.
+* Gather feedback on the current prototype.
 
 Next Sprint:
-* 
+* Conduct the usability testing.
+* Helps in completing the documentation on GitHub
 
