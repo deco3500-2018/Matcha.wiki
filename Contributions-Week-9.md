@@ -2,7 +2,6 @@
 Individual Contributions:
 * Edited the homepage.
 * Created dummy content for homepage page.
-* Designed and developed content for every channel in every community.
 * Glitch prototype can be found [here](https://cautious-lyre.glitch.me/).
 * This current prototype will be used for next sprint user testings.
 * Dropdown animation on homepage
