@@ -13,9 +13,6 @@ An Australian business man went to China for business purposes, had to dine with
 
 How would you know this? Imagine if you do this in front of Chinese people. For that reason, we will learn more about people's travel behaviour and how this application will change their behaviour in the future.
 
-
-(kiv) The concept is about designing a website which contains a great number of cultural differences in many countries which can be searched by categories such as language, gestures, facial expressions, transportation, food, etc. Users are able to compare cultural differences in a number of countries and express their views accordingly. 
-
 ## Insights:
 * People are socially connected.
 * Culture differences influence cross-country social interaction. 
