@@ -1,16 +1,15 @@
 # Nur Aisyah
 Individual Contributions This Sprint:
-* Edited the homepage.
-* Created content for communities page.
-* Designed and developed content for every channel in every community.
-* Created the zone with the help from Lorna and tutors.
-* Our (current) prototype can be found here.
-* This current prototype will be used for all user testings from now on.
-* Performed user testing for Sprint 4. The raw data and results can be found here.
+* Stop prototyping on Glitch
+* Start prototyping on localhost
+* Create team zone with Daniel in workshop class
+* Create private repository on BitBucket for the team members to access
+* Create an on-click javascript function/button on the homepage for the results to display without refreshing the page
+* Create vote page
 
 Next Sprint:
-* Changing our website's access to be available to the public so everyone who views the link can view it without a UQ account.
-* Start on our prototype's 'About' page. This is to house our prototype and promotional material.
+* Finalise database structure
+* Create user indications for locals or foreigners
 
 # Jiaxin Ai
 Individual Contributions This Sprint:
@@ -31,7 +30,6 @@ Individual Contributions This Sprint:
 * Provide more website content to Aisyah adding to the website.
 * Analyze and document the high-fidelity prototype in GitHub. 
 
-
 Next Sprint:
 * Design and document the poster for using at the showcase.
 * Finalize the document in Github
@@ -40,6 +38,7 @@ Next Sprint:
 Individual Contributions This Sprint:
 * Revise the usability testing task sheet with Lorna.
 * Gather feedback on the current prototype.
+* Insert data into database for Gesture and Etiquette table
 
 Next Sprint:
 * Conduct the usability testing.
