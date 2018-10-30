@@ -53,5 +53,5 @@
 
 #### Showcase & Proof of Concept
 * [Conference Poster](https://github.com/deco3500-2018/Matcha/wiki/Conference-poster) 
-* [Proof of Concept](https://github.com/deco3500-2018/Matcha/wiki/Final-Prototype-link) 
+* [Proof of Concept](https://github.com/deco3500-2018/Matcha/wiki/Proof-of-Concept) 
 ***
