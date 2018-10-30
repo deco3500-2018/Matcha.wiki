@@ -21,10 +21,15 @@ Next Sprint:
 
 # Jiawei Liu
 Individual Contributions This Sprint:
-* 
+* Generate interview questions and got feedback from Lorna in terms of questions settings. 
+* Conduct user testing with Jiaxin Ai and gather user feedback.
+* Provide more website content to Aisyah adding to the website.
+* Analyze and document the high-fidelity prototype in GitHub. 
+
 
 Next Sprint:
-* 
+* Design and document the poster for using at the showcase.
+* Finalize the document in Github
 
 # Nur Syafiqah
 Individual Contributions This Sprint:
