@@ -36,7 +36,7 @@
 `01/10/2018 - 07/10/2018`
 * Technology Stack for Web Application
 * [Medium-fidelity Prototype](https://github.com/deco3500-2018/Matcha/wiki/Medium-fidelity-Prototype)
-* User Testing and Evaluation
+* [User Testing and Evaluation](https://github.com/deco3500-2018/Matcha/wiki/User-Testing-and-Evaluation)
 ***
 
 #### Stand-up Week 11
