@@ -19,25 +19,27 @@ After the participant finishes the testing, we will ask the participant a few in
 If there are no other questions, we will tell the participant that this testing session is officially ended, and we are thankful for the participant’s participation.
 
 # Interview questions
-* What do you know about this website? Can you guess its purpose or function?
-* Do you think this website help you know the differences between your culture and other countries’? Why or why not?
-* What do you think of the culture content, would you add any information?
-* What do you think of selecting country and culture content by using drop-down menu?
-* What is one feature you would like to add in this website?
-* Do you think there is anything unnecessary or should be changed from this website?
-* What function do you like most about the website? What is your least like?
-* How well do you understand the gestures based on the website?
+1. What do you know about this website? Can you guess its purpose or function?
+1. Would you use this website to search for information before you go to another country?
+1. Do you think this website help you know the differences between your culture and other countries’? Why or why not?
+1. What feature would you change/add/delete to this website?
+1. How well do you understand the gestures based on the website?
 
 
 Participant 1 
-I think the website allows us know different cultures in different countries
-Yes, the language is not only thing mattered, this website introduces us something of body language differences, for example, nodding
-Maybe it can add some simple greeting language for basic communication 
-It’s okay but a little time-wasting, but I think you can add a searching bar or allow users to type, rather than looking for the items one by one
-Add video to show more clearly explanation
-I think its too simple, no unneccessary information
+1. I think the website allows us to know different cultures in different countries.
+1. Yes, the language is not only thing mattered when I go traveling. This website introduces me language differences which I cannot find on the other website.
+1. Yes, but I think you can add videos to show more clearly explanation
+1. I think you can add a searching bar or allow users to type, rather than looking for the items one by one
+1. The layout is clear, I can understand it easily. 
 
 Participant 2
+1. Is it a cultural learning website?
+1. Definitely, I always use this kind of applications before traveling. I saw some interesting post on your website. 
+1. Yes, there are many things of culture we cannot realize in daily life. It is very great you list that on the site. 
+1. I think you can combine it with that kind of language learning site or social application. Allowing people to make friends around the world would be a good opportunity. 
+1. I can understand. However, I am a little confused about the flows. Are we supposed to browse randomly or with a specific order?
+
 Participant 3
 
 # User testing images
