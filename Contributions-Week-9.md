@@ -21,7 +21,9 @@ Next Sprint:
 
 # Jiawei Liu
 Individual Contributions This Sprint:
-* 
+* Generate and conduct interviews to get further feedback from target users
+* Draw affinity diagram to gain deeper insights and decide project design direction.
+* Draw stakeholder maps to determine the real needs.
 
 Next Sprint:
 * 
