@@ -1,6 +1,6 @@
 ## Stand-up Contents
 * Teaching staff providing direction: Lorna Macdonald 
-* Change of technology from [Glitch](https://glitch.com/) to prototyping on localhost
+* Change of technology from [Glitch](https://glitch.com/) to prototyping on localhost because the unfamiliarity of the stack in Glitch
 * Discuss the hosting of the website on the internet
 > Done
 > * Vote page
