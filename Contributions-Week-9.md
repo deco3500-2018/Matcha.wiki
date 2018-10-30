@@ -5,6 +5,7 @@ Individual Contributions:
 * Glitch prototype can be found [here](https://cautious-lyre.glitch.me/).
 * This current prototype will be used for next sprint user testings.
 * Dropdown animation on homepage
+* Scrolling animation and menu navigation
 
 Next Sprint:
 * Create database structure
