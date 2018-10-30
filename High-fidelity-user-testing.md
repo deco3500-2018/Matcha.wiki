@@ -39,7 +39,8 @@ If there are no other questions, we will tell the participant that this testing 
 1. I think you can combine it with that kind of language learning site or social application. Allowing people to make friends around the world would be a good opportunity. 
 1. I can understand. However, I am a little confused about the flows. Are we supposed to browse randomly or with a specific order?
 
-Participant 3
+**Participant 3**
+
 
 # User testing images
 ![](https://github.com/deco3500-2018/Matcha/blob/master/user%201.JPG)
