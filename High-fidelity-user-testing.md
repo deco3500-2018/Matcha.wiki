@@ -23,10 +23,7 @@ If there are no other questions, we will tell the participant that this testing 
 1. Would you use this website to search for information before you go to another country?
 1. Do you think this website help you know the differences between your culture and other countries’? Why or why not?
 1. What feature would you change/add/delete to this website?
-1. How well do you understand the gestures based on the website?
-
-**Evaluation and improvements**
-At this user evaluation session, we got a number of feedback from users. All the users gave positive answers to our prototype. They can understand the website easily, which proves the success of the usability of our website. 
+1. How well do you understand the gestures based on the website? 
 
 **Participant 1**
 1. I think the website allows us to know different cultures in different countries.
@@ -49,6 +46,8 @@ At this user evaluation session, we got a number of feedback from users. All the
 1. I recommend adding more information related to traveling spots, cultural heritage, food introduction, and so on.
 1. I can understand it very well. It has a good design.
 
+# Evaluation and improvements
+At this user evaluation session, we got a number of feedback from users. All the users gave positive answers to our prototype. They can understand the website easily, which proves the success of the usability of our website. As to the suggestion, one user mentioned adding video to the site so that the audience can get more specific explanations. We also get this feedback from the professor, however, due to the time limitation, we cannot achieve this excellent idea. Also, there is a user suggested us add more information related to traveling spots, and cultural heritage. This is a good idea but not match our domain. We are intended to provide a platform for breaking down cultural barriers, not introducing a place for tourists. The other users suggested adding social function for people making friends. Actually, we already achieved this feature which can be found at vote page or click comment below each content. The user did not notice this function, which might because of the misunderstanding of the word "vote" or did not notice the comment bar. The future opportunities can be improve the social interaction and add video to give meaning. 
 
 # User testing images
 ![](https://github.com/deco3500-2018/Matcha/blob/master/user%201.JPG)
