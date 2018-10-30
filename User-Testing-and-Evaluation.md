@@ -10,19 +10,23 @@ Task Objective 2: Complete the operation of the discussion page and browse the s
 Task Objective 3: Complete the registration and login of the website, and enter the personal page to view the details of the individual.
 # 3. Survey Question Evaluation
 In order to better evaluate the prototype, I prepared a questionnaire for this user test, and I will investigate the user's satisfaction with the prototype from these aspects.
-## Q1: The prototype provides understandable contents for you? (Agree:1, Disagree:5)
-From the result, it can be found that most users think the website content is easy for them to understand, where over 50% of the respondents select strongly agree or agree on the question. 
-## Q2: To what extent your satisfaction with Physical Interaction design of the prototype? (Very unsatisfied:1, Very satisfied:5)
-From the result, it shows that a large proportion of the respondents suggest that they satisfied with the physical interaction of this prototype. This means that the physical interaction design is good to use for most of the users. 
-## Q3: How would you rate the aesthetic aspects of the prototype? (Very low:1, Very high:5)
+### Q1: The prototype provides understandable contents for you? (Agree:1, Disagree:5)
+![](https://github.com/deco3500-2018/Matcha/blob/master/Q1.jpg)
+From the result, it can be found that most users think the website content is easy for them to understand, where over 90% of the respondents select strongly agree or agree on the question.  
+### Q2: How would you rate the aesthetic aspects of the prototype? (Very low:1, Very high:5)
+![](https://github.com/deco3500-2018/Matcha/blob/master/Q2.jpg)
 From the result, it suggests that all of the users are satisfied with the aesthetic aspects to the design of the website prototype, as the respondents all select satisfied. 
-## Q4: How would you rate the functionality of the website? (Very low, Very high)
-Based on the final result, most of the users provide high ratings to the functionalities of the website prototype, and it means that those users think that the website’s functions are with high quality. 
-## Q5: How would you rate the enjoyment of this prototype? (Very low:1, Very high:5)
-According to the result of this question, it can be found that most users select the satisfied and kind of satisfying options, which takes up 71.4% and 28.6% of the respondents’ feedback. 
-## Q6: What do you think about the difficulty of using this prototype? (Very easy:1, Very hard:5)
-For question 3, the result indicates that the majority of the users form two opposing views on the level of difficulty. Many respondents suggest it is easy to complete using the prototype while there are many users think it is difficult to achieve. This suggests that the functions and user interfaces can be difficult to use for those with little experiences. 
-## Q7: Will you use this prototype frequently? ( Very frequent:1, Not often used:5)
+### Q3: How would you rate the functionality of the website? (Very low:1, Very high:5)
+![](https://github.com/deco3500-2018/Matcha/blob/master/Q3.jpg)
+Based on the final result, most of the users provide high ratings to the functionalities of the website prototype, and it means that those users think that the website’s functions are with high quality. But 3o5 of users think we still need to improve the functionailty of the website.
+### Q4: How would you rate the enjoyment of this prototype? (Very low:1, Very high:5)
+![](https://github.com/deco3500-2018/Matcha/blob/master/Q4.jpg)
+According to the result of this question, it can be found that most users select the satisfied and kind of satisfying options, which takes up 40% and 60% of the respondents’ feedback. It means this website is enjoynable but we can more changes to make it better. 
+### Q5: What do you think about the difficulty of using this prototype? (Very easy:1, Very hard:5)
+![](https://github.com/deco3500-2018/Matcha/blob/master/Q5.jpg)
+For question 5, the result indicates that the majority of the users form different views on the level of difficulty. Many respondents suggest it is easy to complete using the prototype. This suggests that the functions and user interfaces can be difficult to use for those with little experiences. 
+### Q6: Will you use this prototype frequently? ( Very frequent:1, Not often used:5)
+![](https://github.com/deco3500-2018/Matcha/blob/master/Q6.jpg)
 According to the result, the result shows that most users will use this prototype frequently or sometimes. This indicates that the prototype is enough attractive to users.
 # 4. Interview Question Evaluation
 ## Q1. Do you think the system has met your demands?
@@ -33,5 +37,12 @@ People often like to compare similar sites to evaluate which one is their favori
 Because the concept of the characteristics of our site is to explore cultural differences, so to suggest the theme of the site by using the background color of the iconic, icons and images is essential. By designing the user interface for the theme of our site, the user experience will be improved.
 ## Q4. What are your opinions on the functionality?
 Through this question, we intend to get feedback from our participants on the functionality of our website and to assess whether existing features are easy to use and clear. Participants can recommend more new features to help us change the function, and then find more potential site users, extend the life of the site to better meet user expectations.
-# 5. Survey Result Analysis
-# 6. Interview Result Analysis
+# 5. Interview Result Analysis
+###  Q1. Do you think the system has met your demands?
+Based on feedback from users, they believe that this site can help them understand the culture of other countries. On this website, they can quickly find the information they want to know, which saves them a lot of time. In addition, they can still see Local people's perception of their own national culture helps them eliminate some cultural misunderstandings and prejudices.
+### Q2. Do the content and the navigation make sense? Compared with the similar other websites?
+Users think that the navigation of the site is very interesting, they can understand the cultural differences by randomly watching and finding a specific country. This not only provides useful information for those who want to travel in other cultural contexts, but also helps other potential users to broaden their horizons and acquire new knowledge.
+### Q3. What do you think the UI design? (color chosen, icon, font)?
+Based on the feedback from the interview, the user suggested that we can add more design elements to the website, make it more attractive, and design a website's own label.
+### Q4. What are your opinions on the functionality?
+The user thinks that the existing function of the website is very good, but can improve the design of the website navigation. The navigation is a bit confusing, and they can't distinguish the difference between some pages.
