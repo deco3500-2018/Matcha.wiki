@@ -1,6 +1,6 @@
 # Testing Protocol
 **Preparation before participant arrives:**
-We will set up our team’s prototype before the participant arrives, so that the participant would not have to wait. 
+We will set up our team’s prototype before the participant arrives so that the participant would not have to wait. 
 
 **Introduction:**
 We will introduce our team and explain our course project to the participant. We will also tell the participant what a user testing is, what it is for, how the process works, and what the participant’s role is.
@@ -11,15 +11,9 @@ We will tell the participant that we are going to begin the testing session. We 
 **Tasks for each member:**
 We have 4 members in our team. One member will be responsible for taking pictures and videos. One member will give prototype for users and observe their facial expressions to see if they are confused or relaxed. One other member will observe the participants and take notes when needed for the future analysis. The last one will give survey and interviews for the users and record the users’ respond. 
 
-**Survey:**
-After the participant finished browse our website, we will ask the participant to fill out a short survey regarding the testing.
 
 **Interview:**
-After the participant finish the survey, we will ask the participant a few interview questions. 
-
-
-**Further data collection:**
-If any interesting or valuable responses and feedbacks popped up during the interview, we will ask additional questions to help us clarify and gather more data.
+After the participant finishes the testing, we will ask the participant a few interview questions. If any interesting or valuable responses and feedbacks popped up during the interview, we will ask additional questions to help us clarify and gather more data.
 
 **Closing:**
 If there are no other questions, we will tell the participant that this testing session is officially ended, and we are thankful for the participant’s participation.
