@@ -9,7 +9,7 @@
 `10/09/2018 - 16/09/2018`
 * [Research Process](https://github.com/deco3500-2018/Matcha/wiki/Research-process)
 * [Interviews - International Tourists](https://github.com/deco3500-2018/Matcha/wiki/Interview-for-International-Tourists)
-* Questionnaire - International Tourists
+* [Questionnaire - International Tourists](https://github.com/deco3500-2018/Matcha/wiki/Questionnaires-for-International-Tourists)
 * [Academic Work & Existing Applications](https://github.com/deco3500-2018/Matcha/wiki/Academic-Work-&-Existing-Applications)
 ***
 
