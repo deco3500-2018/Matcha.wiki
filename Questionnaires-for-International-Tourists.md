@@ -61,4 +61,4 @@ Overall, the survey successfully been held. The total of responses that we got i
 ![](https://github.com/deco3500-2018/Matcha/blob/master/7.PNG)
 
 ## Conclusion
-From this questionnaire, we find that proceed with the project could help tourists in their visiting time to another country. We will use the findings from the questionnaire to build our prototype. 
+From this questionnaire, we find that proceed with the project could help tourists in their visiting time to another country. We will use the findings from the questionnaire to build our prototype. We had done some analysis through the questionnaires, and we decided to focus on gestures and etiquette. From our analysis, we find that gestures and etiquette less provided on any platform. 
