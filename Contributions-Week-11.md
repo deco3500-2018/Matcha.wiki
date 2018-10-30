@@ -18,6 +18,8 @@ Individual Contributions This Sprint:
 * Make the Medium-fidelity prototype and user evaluation(questionnaire and interviews)
 * Conduct user testing with Jiawei Liu and gather user feedback.
 * Analyze the feedbacks from the Medium-fidelity prototype.
+
+
 Next Sprint:
 * Provide design process and document for GitHub.
 * Finish the user testing and evaluation.
